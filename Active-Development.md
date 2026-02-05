@@ -6,7 +6,8 @@ This page outlines features/tools actively being developed for VSVanillaPlus. Th
 
 ## Cartography Table
 
-**Status:** 📐 Designing  
+**Status:** 💻 In Development  
+**Issue**: [#4 Cartography Table](https://github.com/DarkMatterProductions/VSVanillaPlus-Public/issues/4)  
 **Category:** Exploration & Navigation
 
 ### Description
