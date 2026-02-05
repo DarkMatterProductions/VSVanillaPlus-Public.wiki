@@ -20,7 +20,9 @@ A buildable cartography table that provides a centralized location for map manag
   - Add waypoints from personal maps to the table's map
   - Copy waypoints from the table's map to personal maps
 - **Interactive Interface:** Directly add or remove waypoints by interacting with the table's map
-- **Collaborative Use:** Multiple players can use the same table for shared navigation
+- **Collaborative Use:** 
+  - Multiple players can use the same table for shared waypoint information
+  - Add ability to attach notes to table waypoint data
 
 ---
 
