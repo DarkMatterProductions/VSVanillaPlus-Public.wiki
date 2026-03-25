@@ -6,9 +6,9 @@ This page outlines features/tools actively being developed for VSVanillaPlus. Th
 
 ## Discord Integration
 
-**Status:** 💻 In Development
-**Issue**: [#16 Discord Integration](https://github.com/DarkMatterProductions/VSVanillaPlus-Public/issues/16)
-**Category:** Server Administration & Communication
+**Status:** 💻 In Development  
+**Issue**: [#16 Discord Integration](https://github.com/DarkMatterProductions/VSVanillaPlus-Public/issues/16)  
+**Category:** Server Administration & Communication  
 
 ### Description
 
