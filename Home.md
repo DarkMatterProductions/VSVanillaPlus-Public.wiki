@@ -29,6 +29,9 @@ VSVanillaPlus provides a series of quality of life improvements to Vintage Story
 
 Access the mod's configuration through the pause menu by clicking the **"VP Settings"** button. Each feature makes player configurable options available through the `VSVP Settings` button on the Pause Menu that can be adjusted to your preferences.
 
+### Discord Integration
+[Configuration and usage documentation is available here](https://github.com/DarkMatterProductions/VSVanillaPlus-Public/wiki/Discord-Integration)
+
 ## Support
 
 For bug reports, feature requests, or questions, please use the GitHub Issues page.
