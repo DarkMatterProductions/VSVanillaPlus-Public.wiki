@@ -6,7 +6,7 @@ This page outlines features planned for future releases of VSVanillaPlus. These 
 
 ## Cartography Table
 
-**Status:** 🛑 On Hold - Re-evaluating map interface due to constraints within VS Engine. 
+**Status:** 🛑 On Hold - Re-evaluating map interface due to constraints within VS Engine.  
 **Issue**: [#4 Cartography Table](https://github.com/DarkMatterProductions/VSVanillaPlus-Public/issues/4)  
 **Category:** Exploration & Navigation
 
