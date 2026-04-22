@@ -1,3 +1,5 @@
+# VSVanillaPlus — Discord Integration
+
 This document covers everything you need to set up and use the Discord integration feature included in the **VSVanillaPlus** mod for Vintage Story.
 
 ---
@@ -299,7 +301,7 @@ These commands are typed in the in-game chat. They are prefixed with `/`.
 
 **Notes:**
 - The token is single-use and expires when the server restarts. If you miss the window, run `/auth connect` in Discord again to get a new token.
-- Once linked, your Discord account is associated with your VS player UID server-side. This enables features such as account-linking queries and (in future) Discord role rewards.
+- Once linked, your Discord account is associated with your VS player UID server-side. This enables messages to post as your Discord Username, and allows you to use Discord-linked features like Player Group chat relay.
 - See [Account Linking — Full Walkthrough](#account-linking--full-walkthrough) for the complete two-step process.
 
 ---
@@ -673,4 +675,3 @@ You can bridge a Vintage Story **player group** to a dedicated Discord text chan
 | **"Discord channel ID is invalid or not accessible by the bot"** | The bot is not in the channel or lacks permissions to see it. Ensure the bot has `View Channel` permission for that channel. |
 | **Settings panel shows "Access Denied"** | You do not have the `controlserver` privilege on the server. This panel is for server operators only. |
 | **Settings panel shows "Failed to retrieve information from the server"** | The server did not respond within 8 seconds. Close the panel and try opening it again. If the problem persists, check your connection. |
-
